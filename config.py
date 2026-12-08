@@ -1,6 +1,3 @@
-BOT_TOKEN = "8549241759:AAElstwMLjrRXcSSUFTZJptcV4yvlxWNdQU"
-NEWS_CHANNEL = "@cub1ecuber"  # Kanal username (2x mukofot uchun)
-
 # Do'kon itemlari: kalit: (nomi, narxi, valyuta_turi, tavsif)
 SHOP_ITEMS = {
     "himoya": ("🛡 Himoya", 100, "dollar", "Bir marta hayotingizni saqlab qoladi."),
